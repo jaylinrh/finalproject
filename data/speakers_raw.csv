@@ -1,0 +1,39 @@
+language,family,branch,l1_speakers,l2_speakers,total_speakers,un_official
+English (excl. creole languages ),Indo-European,Germanic,372,"1,121","1,493",Yes
+Mandarin Chinese (incl. Standard Chinese ),Sino-Tibetan,Sinitic,988,194,"1,183",Yes
+Hindi (excl. Urdu ),Indo-European,Indo-Aryan,347,264,611,No
+Spanish (excl. creole languages ),Indo-European,Romance,487,75,561,Yes
+Modern Standard Arabic (excl. dialects ),Afro-Asiatic,Semitic,0,335,335,Yes
+French (excl. creole languages ),Indo-European,Romance,75,258,334,Yes
+Bengali,Indo-European,Indo-Aryan,234,43,274,No
+Portuguese (excl. creole languages ),Indo-European,Romance,252,18,269,No
+Indonesian,Austronesian,Malayo-Polynesian,78,177,255,No
+Urdu (excl. Hindi ),Indo-European,Indo-Aryan,78,168,246,No
+Russian,Indo-European,Balto-Slavic,133,77,210,Yes
+Standard German,Indo-European,Germanic,76,57,133,No
+Japanese,Japonic,— N/a,124,2,126,No
+Nigerian Pidgin,English Creole,West African Pidgin English,5,116,121,No
+Egyptian Arabic (excl. other Arabic dialects ),Afro-Asiatic,Semitic,83,35,118,No
+Marathi,Indo-European,Indo-Aryan,83,16,99,No
+Vietnamese,Austroasiatic,Vietic,86,11,97,No
+Telugu,Dravidian,South-Central,83,13,96,No
+Swahili,Niger–Congo,Bantu,4,91,95,No
+Hausa,Afro-Asiatic,Chadic,58,36,94,No
+Turkish,Turkic,Oghuz,86,7,94,No
+Western Punjabi (excl. Eastern Punjabi ),Indo-European,Indo-Aryan,— N/a,— N/a,90,No
+Tagalog,Austronesian,Malayo-Polynesian,33,54,87,No
+Tamil,Dravidian,South,79,8,86,No
+Yue Chinese (incl. Cantonese ),Sino-Tibetan,Sinitic,85,1,86,No
+Wu Chinese (incl. Shanghainese ),Sino-Tibetan,Sinitic,83,<1,83,No
+Iranian Persian (excl. other Persian dialects ),Indo-European,Iranian,65,17,82,No
+Korean,Koreanic,— N/a,82,1,82,No
+Amharic,Afro-Asiatic,Semitic,39,39,78,No
+Thai,Kra–Dai,Zhuang–Tai,27,44,71,No
+Javanese,Austronesian,Malayo-Polynesian,— N/a,— N/a,69,No
+Italian,Indo-European,Romance,60,6,66,No
+Gujarati,Indo-European,Indo-Aryan,58,5,62,No
+Kannada,Dravidian,South,44,15,59,No
+Levantine Arabic (excl. other Arabic dialects ),Afro-Asiatic,Semitic,55,3,58,No
+Sudanese Arabic (excl. other Arabic dialects ),Afro-Asiatic,Semitic,43,11,54,No
+Yoruba,Niger-Congo,Yoruboid,48,5,53,No
+Bhojpuri,Indo-European,Indo-Aryan,53,<1,53,No

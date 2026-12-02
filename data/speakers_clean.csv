@@ -1,0 +1,39 @@
+language,family,branch,l1_speakers,l2_speakers,total_speakers,un_official,scope_note,total_mismatch,outlier
+English,Indo-European,Germanic,372.0,1121.0,1493.0,True,excl. creole languages ,False,True
+Mandarin Chinese,Sino-Tibetan,Sinitic,988.0,194.0,1183.0,True,incl. Standard Chinese ,False,True
+Hindi,Indo-European,Indo-Aryan,347.0,264.0,611.0,False,excl. Urdu ,False,True
+Spanish,Indo-European,Romance,487.0,75.0,561.0,True,excl. creole languages ,False,True
+Modern Standard Arabic,Afro-Asiatic,Semitic,0.0,335.0,335.0,True,excl. dialects ,False,False
+French,Indo-European,Romance,75.0,258.0,334.0,True,excl. creole languages ,False,False
+Bengali,Indo-European,Indo-Aryan,234.0,43.0,274.0,False,,True,False
+Portuguese,Indo-European,Romance,252.0,18.0,269.0,False,excl. creole languages ,False,False
+Indonesian,Austronesian,Malayo-Polynesian,78.0,177.0,255.0,False,,False,False
+Urdu,Indo-European,Indo-Aryan,78.0,168.0,246.0,False,excl. Hindi ,False,False
+Russian,Indo-European,Balto-Slavic,133.0,77.0,210.0,True,,False,False
+Standard German,Indo-European,Germanic,76.0,57.0,133.0,False,,False,False
+Japanese,Japonic,— N/a,124.0,2.0,126.0,False,,False,False
+Nigerian Pidgin,English Creole,West African Pidgin English,5.0,116.0,121.0,False,,False,False
+Egyptian Arabic,Afro-Asiatic,Semitic,83.0,35.0,118.0,False,excl. other Arabic dialects ,False,False
+Marathi,Indo-European,Indo-Aryan,83.0,16.0,99.0,False,,False,False
+Vietnamese,Austroasiatic,Vietic,86.0,11.0,97.0,False,,False,False
+Telugu,Dravidian,South-Central,83.0,13.0,96.0,False,,False,False
+Swahili,Niger–Congo,Bantu,4.0,91.0,95.0,False,,False,False
+Hausa,Afro-Asiatic,Chadic,58.0,36.0,94.0,False,,False,False
+Turkish,Turkic,Oghuz,86.0,7.0,94.0,False,,False,False
+Western Punjabi,Indo-European,Indo-Aryan,,,90.0,False,excl. Eastern Punjabi ,False,False
+Tagalog,Austronesian,Malayo-Polynesian,33.0,54.0,87.0,False,,False,False
+Tamil,Dravidian,South,79.0,8.0,86.0,False,,False,False
+Yue Chinese,Sino-Tibetan,Sinitic,85.0,1.0,86.0,False,incl. Cantonese ,False,False
+Wu Chinese,Sino-Tibetan,Sinitic,83.0,0.5,83.0,False,incl. Shanghainese ,False,False
+Iranian Persian,Indo-European,Iranian,65.0,17.0,82.0,False,excl. other Persian dialects ,False,False
+Korean,Koreanic,— N/a,82.0,1.0,82.0,False,,False,False
+Amharic,Afro-Asiatic,Semitic,39.0,39.0,78.0,False,,False,False
+Thai,Kra–Dai,Zhuang–Tai,27.0,44.0,71.0,False,,False,False
+Javanese,Austronesian,Malayo-Polynesian,,,69.0,False,,False,False
+Italian,Indo-European,Romance,60.0,6.0,66.0,False,,False,False
+Gujarati,Indo-European,Indo-Aryan,58.0,5.0,62.0,False,,False,False
+Kannada,Dravidian,South,44.0,15.0,59.0,False,,False,False
+Levantine Arabic,Afro-Asiatic,Semitic,55.0,3.0,58.0,False,excl. other Arabic dialects ,False,False
+Sudanese Arabic,Afro-Asiatic,Semitic,43.0,11.0,54.0,False,excl. other Arabic dialects ,False,False
+Yoruba,Niger-Congo,Yoruboid,48.0,5.0,53.0,False,,False,False
+Bhojpuri,Indo-European,Indo-Aryan,53.0,0.5,53.0,False,,False,False

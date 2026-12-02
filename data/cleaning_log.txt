@@ -1,0 +1,34 @@
+WALS
+  languages.csv: 2,662 rows; values.csv: 76,475 rows
+  81A: Order of Subject, Object and Verb
+  83A: Order of Object and Verb
+  85A: Order of Adposition and Noun Phrase
+  86A: Order of Genitive and Noun
+  87A: Order of Adjective and Noun
+  values for the five features: 6,694
+  dropped 1,039 languages coded for none of the five features
+  dropped 0 languages without coordinates
+  WALS table: 1,623 languages
+    word_order: 1,376 languages coded
+    object_verb: 1,518 languages coded
+    adposition: 1,184 languages coded
+    genitive_noun: 1,249 languages coded
+    adjective_noun: 1,367 languages coded
+
+Speaker counts (Wikipedia)
+  raw rows: 38
+  removed 0 empty rows
+  removed 0 duplicate languages
+  converted text to numbers (millions); '<1' values set to 0.5: 2
+  missing values (N/a) left empty: 4
+  totals filled from L1 + L2: 0
+  totals that differ from L1 + L2 by more than 2 million: 1
+  outliers by the 1.5 x IQR rule (kept, flagged): English, Mandarin Chinese, Hindi, Spanish
+  clean rows: 38
+  scraped rows combined into one WALS language: 0
+
+Merge
+  WALS names shared by more than one language: 0
+  scraped languages matched to WALS: 34 of 38
+  unmatched: Nigerian Pidgin, Wu Chinese, Javanese, Sudanese Arabic
+  project table: 1,623 rows, 34 with speaker counts
