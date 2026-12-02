@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who Does What to Whom: Word Order in the World's Languages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">CSCE 567 Final Project &middot; Jaylin Hughes</p>
+    <h1>Who does what to whom: word order in the world's languages</h1>
+    <p class="lede">
+      Every language has a usual order for the <strong>subject</strong> (who acts),
+      the <strong>object</strong> (who is acted on) and the <strong>verb</strong> (the action).
+      English says <em>the dog chased the cat</em>: subject, verb, object, or <strong>SVO</strong>.
+      Japanese and Hindi put the verb last (<strong>SOV</strong>); Irish and Classical Arabic put it
+      first (<strong>VSO</strong>). This page shows how common each order is, where each is
+      spoken, and how this one choice predicts other parts of a language's grammar.
+    </p>
+  </header>
+
+  <main>
+    <section class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Executive summary</h2>
+      <ul id="summary-points" class="summary-points">
+        <li>Loading data...</li>
+      </ul>
+    </section>
+
+    <section class="dashboard" aria-label="Interactive charts">
+      <div class="controls" role="group" aria-label="Filters">
+        <label>Color map by
+          <select id="map-feature"></select>
+        </label>
+        <label>Region
+          <select id="macroarea-filter"></select>
+        </label>
+        <label>Family
+          <select id="family-filter"></select>
+        </label>
+        <label>Heatmap: word order vs.
+          <select id="heat-feature"></select>
+        </label>
+        <button id="reset-button" type="button">Reset all</button>
+      </div>
+      <p id="selection-status" class="status" aria-live="polite"></p>
+
+      <article class="panel panel-map">
+        <h3>Where each order is spoken</h3>
+        <p class="panel-note">One dot per language, placed at its WALS coordinates.
+          Drag on the map to select an area; the other charts update to match.</p>
+        <div id="map-legend" class="legend"></div>
+        <div id="map" class="chart"></div>
+      </article>
+
+      <div class="panel-row">
+        <article class="panel">
+          <h3>How many languages use each order</h3>
+          <p class="panel-note">Click a bar to highlight those languages on the map.</p>
+          <div id="bar-chart" class="chart"></div>
+          <details class="table-view">
+            <summary>Show as a table</summary>
+            <table id="bar-table"></table>
+          </details>
+        </article>
+
+        <article class="panel">
+          <h3>What word order predicts</h3>
+          <p class="panel-note">Each cell counts the languages with both values.
+            Darker cells are more common combinations.</p>
+          <div id="heatmap" class="chart"></div>
+        </article>
+      </div>
+
+      <div class="panel-row">
+        <article class="panel">
+          <h3>Share of languages vs. share of speakers</h3>
+          <p class="panel-note">Left: share of languages with each order.
+            Right: share of speakers, for the large languages with speaker counts.</p>
+          <div id="slope-chart" class="chart"></div>
+        </article>
+
+        <article class="panel" aria-live="polite">
+          <h3>Language detail</h3>
+          <div id="detail-card" class="detail-card">
+            <p class="panel-note">Click a dot on the map to see one language's word-order profile.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="explainers" aria-labelledby="explain-title">
+      <h2 id="explain-title">What each chart shows</h2>
+      <dl>
+        <dt>World map (dot map)</dt>
+        <dd>Word order is not spread evenly. SOV dominates much of Asia, SVO is common across
+          Europe, sub-Saharan Africa and Southeast Asia, and VSO appears in clusters such as the
+          Celtic languages, parts of the Middle East, Polynesia and Mesoamerica. Use the dropdown
+          to color the map by any of the five features.</dd>
+        <dt>Frequency (bar chart)</dt>
+        <dd>SOV and SVO together cover most languages. Orders that put the object first (OVS, OSV)
+          are very rare. "No dominant order" is kept as its own category because flexible order
+          is a real property of languages such as Russian, not missing data.</dd>
+        <dt>Correlation (heatmap)</dt>
+        <dd>Languages tend to be consistent. Verb-final (SOV) languages mostly use postpositions
+          and put the possessor before the noun; verb-initial and SVO languages mostly use
+          prepositions. This is the pattern Joseph Greenberg described in his word-order
+          universals.</dd>
+        <dt>Languages vs. speakers (slope chart)</dt>
+        <dd>Counting languages and counting people give different pictures. A few very large SVO
+          languages (English, Mandarin, Spanish) hold a share of the world's speakers far larger
+          than SVO's share of languages.</dd>
+      </dl>
+    </section>
+
+    <section class="explainers" aria-labelledby="datasets-title">
+      <h2 id="datasets-title">Why these datasets</h2>
+      <p><strong>World Atlas of Language Structures (WALS).</strong> The standard reference for
+        comparing grammar across languages: thousands of languages with coordinates, families and
+        expert-coded grammatical features. It is the only open source that codes word order
+        consistently at this scale.</p>
+      <p><strong>Speaker counts (Wikipedia, from Ethnologue).</strong> WALS treats every language
+        equally, whether it has 200 speakers or a billion. Adding speaker counts shows the
+        human side of the same question: which orders most people actually use.</p>
+    </section>
+
+    <section class="explainers" aria-labelledby="actions-title">
+      <h2 id="actions-title">Action items</h2>
+      <ol>
+        <li>Use the map and bar chart in an introductory linguistics or language-learning
+          session to introduce SOV, SVO and VSO with real distributions.</li>
+        <li>Use the heatmap to have students test a Greenberg universal themselves: choose a
+          feature, predict the darkest cell, then check.</li>
+        <li>Compare regions with the region filter before drawing conclusions. Some regions and
+          families are better documented than others, so counts reflect the WALS sample as well
+          as the world.</li>
+        <li>Send feedback on which other features (for example, question words or relative
+          clauses) would be most useful to add next.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Data: Dryer, Matthew S. &amp; Haspelmath, Martin (eds.) 2013. <em>WALS Online</em> (v2020).
+      Max Planck Institute for Evolutionary Anthropology. CC-BY-4.0.
+      <a href="https://wals.info">wals.info</a>.
+      Speaker counts: Wikipedia, "List of languages by total number of speakers" (Ethnologue
+      figures), CC-BY-SA-4.0. Land outline: Natural Earth (public domain).</p>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
