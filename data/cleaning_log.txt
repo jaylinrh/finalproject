@@ -6,8 +6,10 @@ WALS
   86A: Order of Genitive and Noun
   87A: Order of Adjective and Noun
   values for the five features: 6,694
+  duplicate language/feature pairs: 0
   dropped 1,039 languages coded for none of the five features
   dropped 0 languages without coordinates
+  regions from v2020.4: 1,623 languages; 0 without a region set to Unknown
   WALS table: 1,623 languages
     word_order: 1,376 languages coded
     object_verb: 1,518 languages coded

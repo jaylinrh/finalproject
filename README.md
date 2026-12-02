@@ -9,6 +9,7 @@ word-order patterns.
 | Dataset | How it is obtained | Script |
 |---|---|---|
 | WALS Online v2020 (four CLDF tables: languages, parameters, values, codes) | Downloaded | `download_wals.py` |
+| WALS CLDF v2020.4 `languages.csv`, used only for each language's region (v2020 leaves that column empty) | Downloaded | `download_wals.py` |
 | Speaker counts, Wikipedia "List of languages by total number of speakers" | Scraped with requests + BeautifulSoup | `scrape_speakers.py` |
 
 The two are joined by language name in `clean_merge.py`. Names that differ

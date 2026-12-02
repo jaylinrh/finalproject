@@ -250,6 +250,7 @@ button:hover { background: var(--surface-page); }
 .explainers p,
 .explainers li { color: var(--text-secondary); }
 .explainers strong { color: var(--text-primary); }
+.explainers a { color: inherit; }
 
 .page-footer {
   padding-top: 16px;

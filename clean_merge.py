@@ -4,6 +4,7 @@ All files are read from and written to the data/ folder.
 
 Inputs (from the other two scripts):
     wals_languages.csv, wals_parameters.csv, wals_values.csv, wals_codes.csv
+    wals_languages_v2020.4.csv (used only for each language's region)
     speakers_raw.csv
 
 Outputs:
@@ -95,8 +96,12 @@ def build_wals_table() -> pd.DataFrame:
     )
     log(f"  values for the five features: {len(selected):,}")
 
-    # One row per language, one column per feature.
-    # Planned addition: check for duplicate language/feature pairs before pivoting.
+    # One row per language, one column per feature. Each language should have
+    # at most one value per feature; stop with a clear message if not.
+    duplicates = selected.duplicated(subset=["Language_ID", "Parameter_ID"]).sum()
+    log(f"  duplicate language/feature pairs: {duplicates}")
+    if duplicates:
+        raise ValueError(f"{duplicates} languages have more than one value for a feature")
     wide = selected.pivot(
         index="Language_ID",
         columns="Parameter_ID",
@@ -105,6 +110,10 @@ def build_wals_table() -> pd.DataFrame:
 
     wals = languages.merge(wide, left_on="ID", right_on="Language_ID", how="left")
     wals = wals.drop(columns="Language_ID")  # same values as ID
+
+    # v2020 leaves Macroarea empty; take each language's region from v2020.4.
+    regions = pd.read_csv(DATA_DIR / "wals_languages_v2020.4.csv", usecols=["ID", "Macroarea"])
+    wals["Macroarea"] = wals["ID"].map(regions.set_index("ID")["Macroarea"])
 
     keep = ["ID", "Name", "Family", "Genus", "Macroarea", "Latitude", "Longitude",
             "ISO639P3code", "Glottocode", *feature_ids]
@@ -123,6 +132,8 @@ def build_wals_table() -> pd.DataFrame:
     wals = wals.dropna(subset=["latitude", "longitude"])
     log(f"  dropped {before - len(wals):,} languages without coordinates")
 
+    log(f"  regions from v2020.4: {wals['macroarea'].notna().sum():,} languages; "
+        f"{wals['macroarea'].isna().sum()} without a region set to Unknown")
     wals["macroarea"] = wals["macroarea"].fillna("Unknown")
     log(f"  WALS table: {len(wals):,} languages")
     for column in feature_columns:
